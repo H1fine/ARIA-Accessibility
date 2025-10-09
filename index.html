@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Document</title>
+   
+</head>
+<body>
+    
+        <header>
+            
+            <h1>Welcome to Aria Accesibility</h1>
+            <h2>Let's Get Started</h2>
+    <!-- Navigation section with ARIA role -->
+            <nav role="navigate">
+    <!-- role="navigation" tells assistive tech this section helps users move through the site -->              
+                <ul>
+                    <li><a href="#">Look In Here</a></li>
+                    <li><a href="#">Look Over There</a></li>
+                    <li><a href="#">Look Else Where</a></li>
+                </ul> 
+             
+                   
+             <form>
+                <!-- Input field with aria-label -->   
+                <div class="query-email">
+                    <input aria-label="search" type="search" name="q" placeholder="Search query">
+                 <!-- aria-label gives a name for screen readers when there's no visible label -->
+                    <input type="submit" value="Fetch!">
+                <!-- Second input field with associated label -->
+                    <label for="email">Subscribe Now!</label>
+                    <input aria-label="email" id="subscribe" name="subscribe" placeholder="Email Here">
+                    <input type="submit" value="News!">
+                </div>
+
+                <div id="btn" data-message="My button" tabindex="0" role="button">
+                    Click me!
+                </div>
+
+                <!-- Button with aria-label -->
+
+                <button id="close" aria-label="Close">Close Here!
+                    <svg
+                         aria-hidden="true" focusable="false" width="17" height="17"
+                         xmlns="http://www.w3.org/2000/svg"></svg>
+      
+                    </svg>
+                </button>
+    
+             </form> 
+             
+            
+        </header>
+    
+
+    <main>
+
+        <section>
+
+         <p>ARIA and web accessibility work together to make the web inclusive, understandable, and operable for all users</p>
+
+        </section>
+
+       
+    </main>
+
+</body>
+</html>
